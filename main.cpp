@@ -270,22 +270,16 @@ void task10_common_elements() {
 // Точка входа
 // ==========================================
 int main() {
-    // Ускорение ввода-вывода
-    std::ios_base::sync_with_stdio(false);
-    std::cin.tie(NULL);
-
-    // Раскомментируйте нужную функцию для тестирования конкретной задачи:
-    
-    // task1_remove_duplicates();
-    // task2_word_frequencies();
-    // task3_second_largest();
-    // task4_customer_queue();
-    // task5_bracket_sequence();
-    // task6_most_frequent();
-    // task7_merge_arrays();
-    // task8_kth_element();
-    // task9_action_history();
-    // task10_common_elements();
+    task1_remove_duplicates();
+    task2_word_frequencies();
+    task3_second_largest();
+    task4_customer_queue();
+    task5_bracket_sequence();
+    task6_most_frequent();
+    task7_merge_arrays();
+    task8_kth_element();
+    task9_action_history();
+    task10_common_elements();
 
     return 0;
 }
